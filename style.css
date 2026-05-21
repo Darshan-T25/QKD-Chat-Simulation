@@ -1,0 +1,133 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7fb;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+header h1 {
+  margin: 30px 0 10px;
+  font-size: 28px;
+  color: #1e1e2f;
+}
+
+.top-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.top-controls button {
+  background: linear-gradient(135deg, #4a90e2, #357ABD);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.top-controls button:hover {
+  background: linear-gradient(135deg, #357ABD, #2a65b2);
+  transform: scale(1.05);
+}
+
+#intruderStatusText {
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+}
+
+.chat-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 36px;
+  margin-top: 20px;
+  padding: 0 24px;
+}
+
+.device {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: min(440px, 100%);
+}
+
+.device h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.device input {
+  width: 100%;
+  padding: 8px 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  display: block;
+}
+
+.device button {
+  background-color: #2d85f0;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.device button:hover {
+  background-color: #186bd3;
+}
+
+.device p {
+  margin: 0 0 24px;
+}
+
+#key1,
+#key2 {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  line-height: 1.45;
+}
+
+.log-section {
+  margin: 40px auto;
+  max-width: 90%;
+}
+
+.log-section h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.log-box {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+  text-align: left;
+  font-family: monospace;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}

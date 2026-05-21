@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Chat Simulator (BB84 Protocol)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Quantum Chat Simulator (BB84 Protocol)</h1>
+  </header>
+
+  <div class="top-controls">
+    <button id="toggleIntruderBtn">Toggle Intruder</button>
+    <span id="intruderStatusText">Intruder Status: <strong id="intruderStatus">OFF</strong></span>
+    <button id="simulateQKDBtn">Simulate QKD</button>
+  </div>
+
+  <main class="chat-container">
+    <section class="device">
+      <h2>Device 1 (Sender)</h2>
+      <p><span id="key1">Device 1 session: No verified key</span></p>
+      <input type="text" id="msg1" placeholder="Hello" />
+      <button id="send1" disabled>Send</button>
+    </section>
+
+    <section class="device">
+      <h2>Device 2 (Receiver)</h2>
+      <p><span id="key2">Device 2 session: No verified key</span></p>
+      <input type="text" id="msg2" placeholder="Hello" />
+      <button id="send2" disabled>Send</button>
+    </section>
+  </main>
+
+  <section class="log-section">
+    <h3>Qubit Transmission Log</h3>
+    <div id="qubitLog" class="log-box"></div>
+    <h3>Chat History</h3>
+    <div id="chatHistory" class="log-box"></div>
+  </section>
+
+  <script type="module" src="ui-controller.js"></script>
+</body>
+</html>
